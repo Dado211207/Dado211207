@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-header.svg" width="100%" alt="Dragan Doncic — IT Manager Assistant and software developer in Montenegro" />
+  <img src="./assets/header.png" width="100%" alt="Dragan Dončić — IT Manager Assistant and full-stack developer in Montenegro, with screenshots of Moja Župa, FireNexa and JARVIS" />
 </p>
 
 <p align="center">
@@ -10,27 +10,27 @@
 
 ## About me
 
-I'm **Dragan Doncic**, an IT Manager Assistant at **Hyatt Regency Kotor Bay Resort** and a software developer based in Montenegro. I work across hotel IT operations, networks, endpoints and guest technology, and build web products and local software with a focus on reliability and clear user experience.
+I'm **Dragan Dončić**, an IT Manager Assistant at **Hyatt Regency Kotor Bay Resort** and a full-stack software developer based in Montenegro. I look after hotel IT operations, networks, endpoints and guest technology, and I build web and mobile apps that solve real problems for real communities.
 
-My work spans operational support and product delivery: **Microsoft 365, Opera PMS, D-Link, Ruckus and Hikvision** in hotel environments; **React, TypeScript, Python, FastAPI, PostgreSQL/Supabase and GitHub Actions** in software projects. Outside work, I support Boka Diving Academy and volunteer with DVD Tivat.
+I care about software that ordinary people can use without a manual: clear interfaces, careful testing, and releases that only go out when they are ready.
 
 ## Selected work
 
-<a href="https://dragandoncic.com/projects/firenexa/"><img src="./assets/card-firenexa.svg" width="100%" alt="FireNexa — fire and rescue response platform, operational pilot" /></a>
+<a href="https://dragandoncic.com/projects/moja-zupa/"><img src="./assets/card-mojazupa.png" width="100%" alt="Moja Župa — app for Catholic parish communities, with real app screenshots; Android in closed testing" /></a>
 
-**FireNexa** — A response coordination platform for authorized fire and rescue teams: call-outs, member responses, attendance and intervention records. **Operational pilot; not a public emergency reporting service.** [Case study](https://dragandoncic.com/projects/firenexa/) · [Source](https://github.com/Dado211207/dvd-tivat-app)
+**Moja Župa** — An app for Catholic parish communities: follow your parishes, see Mass and event times, read announcements and choose your notifications. Bilingual, usable without an account. **Web pilot on real parish data; Android app in closed testing on Google Play.** [Case study](https://dragandoncic.com/projects/moja-zupa/)
 
-<a href="https://github.com/Dado211207/jarvis-windows-ai-assistant"><img src="./assets/card-jarvis.svg" width="100%" alt="JARVIS — local Windows AI assistant in development" /></a>
+<a href="https://dragandoncic.com/projects/firenexa/"><img src="./assets/card-firenexa.png" width="100%" alt="FireNexa — response coordination platform for fire and rescue teams, with real app screenshots; pilot in Tivat" /></a>
 
-**JARVIS** — A Windows AI assistant with a local dashboard, memory, system tools and approval controls for sensitive actions. **In development.** [Source and documentation](https://github.com/Dado211207/jarvis-windows-ai-assistant)
+**FireNexa** — A response coordination platform for fire and rescue teams: call-outs, crew replies, team coordination and intervention records. **Pilot with teams in Tivat; not a public emergency reporting service.** [Case study](https://dragandoncic.com/projects/firenexa/)
 
-<a href="https://bokadive.com"><img src="./assets/card-boka.svg" width="100%" alt="Boka Diving Academy — bilingual diving website" /></a>
+<a href="https://dragandoncic.com/projects/jarvis/"><img src="./assets/card-jarvis.png" width="100%" alt="JARVIS — local Windows AI assistant, with a screenshot of its chat; in development" /></a>
+
+**JARVIS** — A Windows AI assistant you control by typing or speaking. It runs on your own computer, keeps credentials away from the browser and asks for approval before risky actions. **In development.** [Case study](https://dragandoncic.com/projects/jarvis/)
+
+<a href="https://bokadive.com"><img src="./assets/card-boka.png" width="100%" alt="Boka Diving Academy — bilingual diving website, with a screenshot of its home page; live" /></a>
 
 **Boka Diving Academy** — A bilingual website for diving courses, academy information and marine conservation. [Live website](https://bokadive.com) · [Case study](https://dragandoncic.com/projects/boka-diving-academy/)
-
-<a href="https://dragandoncic.com"><img src="./assets/card-portfolio.svg" width="100%" alt="dragandoncic.com — bilingual portfolio and case studies" /></a>
-
-**Personal portfolio** — A bilingual, responsive site with project case studies and downloadable CV. [Explore the site](https://dragandoncic.com) · [View CV](https://dragandoncic.com/cv/)
 
 ### More website work
 
@@ -38,11 +38,22 @@ My work spans operational support and product delivery: **Microsoft 365, Opera P
 |:--|:--|:--|
 | Caritas Kotorske biskupije | Organization website and content structure | [Case study](https://dragandoncic.com/projects/caritas-kotorske-biskupije/) · [Website](https://caritaskb.com) |
 | Hrvatska nastava Crna Gora | School information, activities and updates | [Case study](https://dragandoncic.com/projects/hrvatska-nastava-crna-gora/) · [Website](https://www.hrvatska-nastava-crnagora.com) |
+| dragandoncic.com | Bilingual portfolio with case studies, video tours and CV | [Website](https://dragandoncic.com) · [CV](https://dragandoncic.com/cv/) |
+
+### Open source
+
+**[dado-claude-toolkit](https://github.com/Dado211207/dado-claude-toolkit)** — A Claude Code plugin marketplace with skills, review agents and safety hooks for disciplined, verifiable work in a repository. Standard library only, with validation tests.
+
+## Tech I work with
+
+**Software:** TypeScript · React · React Native · Expo · Python · FastAPI · PostgreSQL / Supabase · Row Level Security · Firebase Cloud Messaging · PWA · Netlify · GitHub Actions
+
+**IT operations:** Microsoft 365 · Opera PMS · networking (D-Link, Ruckus) · Hikvision surveillance · endpoints and guest technology
 
 ## How I work
 
 I turn real operational needs into usable tools, verify them with automated and hands-on testing, and document what is ready for people to use. In safety-sensitive work, a working demo and an approved operational release are different milestones.
 
-**Core areas:** hotel IT and infrastructure · web and Windows software · bilingual interfaces · accessibility · test automation · controlled releases.
+Outside work, I support Boka Diving Academy and volunteer with DVD Tivat.
 
-For more detail, screenshots and contact information, see **[dragandoncic.com](https://dragandoncic.com)**.
+For screenshots, video tours and contact details, see **[dragandoncic.com](https://dragandoncic.com)**.
